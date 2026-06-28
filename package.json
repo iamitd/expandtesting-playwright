@@ -1,0 +1,21 @@
+{
+  "name": "expandtesting-playwright",
+  "version": "1.0.0",
+  "description": "UI-автотесты для песочницы practice.expandtesting.com (Playwright + TypeScript)",
+  "scripts": {
+    "start": "node run",
+    "test": "playwright test"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "qa",
+    "automation",
+    "e2e"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0"
+  }
+}

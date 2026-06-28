@@ -38,17 +38,6 @@ npm test     # все тесты headless, без меню
 
 Меняются прямо в файле или через меню (`4. Настройки`).
 
-## Структура
-
-```
-settings.ts            настройки прогона
-playwright.config.ts   конфиг раннера
-run.js                 консольное меню запуска
-pages/                 Page Object Model
-tests/                 спецификации (6 файлов)
-test-data/             тест-данные
-```
-
 ## Покрытие (26 тестов)
 
 | Страница | Сценарии |
@@ -59,5 +48,3 @@ test-data/             тест-данные
 | /checkboxes | активация; деактивация; переключение; сброс после reload |
 | /key-presses | Escape, Control, Enter, Backspace, Tab, Shift, Alt |
 | /autocomplete | поиск «Canada» и выбор из списка |
-
-Тесты вне исходного ТЗ помечены `[вне ТЗ]` в названии.

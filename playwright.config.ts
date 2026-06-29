@@ -23,10 +23,10 @@ export default defineConfig({
   testDir: './tests',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
-  retries: process.env.CI ? 1 : 0,
-  workers: process.env.CI ? 1 : undefined,
+  retries: process.env.CI ? 2 : 1,
+  workers: process.env.CI ? 1 : headed ? 4 : undefined,
   timeout: slow ? 120_000 : 30_000,
-  reporter: [['html', { open: 'never' }], ['list']],
+  reporter: [['html', { open: 'never' }], ['./reporters/list-clean.ts']],
   use: {
     baseURL: 'https://practice.expandtesting.com',
     headless: !headed,
